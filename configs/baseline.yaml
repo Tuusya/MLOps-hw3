@@ -1,0 +1,23 @@
+version: "baseline-v1"
+prompt_version: "prompt-v1"
+corpus_version: "knowledge-v1"
+
+llm:
+  temperature: 0.0
+  max_tokens: 800
+  timeout_sec: 120
+
+agent:
+  max_steps: 5
+  max_repeated_tool_calls: 2
+  request_timeout_sec: 180
+
+retrieval:
+  chunk_size: 600
+  chunk_overlap: 100
+  top_k: 4
+  candidate_pool: 10
+  keyword_rerank_weight: 0.0
+
+memory:
+  top_k: 3

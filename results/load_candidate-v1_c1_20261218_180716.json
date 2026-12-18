@@ -1,0 +1,91 @@
+{
+  "config_version": "candidate-v1",
+  "concurrency": 1,
+  "warmup": 2,
+  "requests": 10,
+  "median_ttft_ms": 3277.88,
+  "median_total_ms": 7487.52,
+  "error_rate": 0.0,
+  "measurements": [
+    {
+      "idx": 0,
+      "query": "Пройдёт ли один файл 1025 МиБ на Team?",
+      "state": "completed",
+      "error": null,
+      "ttft_ms": 285.58,
+      "total_ms": 4217.07
+    },
+    {
+      "idx": 1,
+      "query": "Сколько дней хранится корзина на Team?",
+      "state": "completed",
+      "error": null,
+      "ttft_ms": 273.43,
+      "total_ms": 6570.16
+    },
+    {
+      "idx": 2,
+      "query": "Какой у моей организации сейчас тариф?",
+      "state": "completed",
+      "error": null,
+      "ttft_ms": 5128.19,
+      "total_ms": 9541.73
+    },
+    {
+      "idx": 3,
+      "query": "Есть ли сейчас проблема с загрузкой у нас?",
+      "state": "completed",
+      "error": null,
+      "ttft_ms": 3010.03,
+      "total_ms": 9388.55
+    },
+    {
+      "idx": 4,
+      "query": "Для Team пришёл 429 и Retry-After: 9. Когда повторять?",
+      "state": "completed",
+      "error": null,
+      "ttft_ms": 3307.14,
+      "total_ms": 5262.53
+    },
+    {
+      "idx": 5,
+      "query": "Поддерживает ли наша текущая подписка SAML SSO?",
+      "state": "completed",
+      "error": null,
+      "ttft_ms": 3421.66,
+      "total_ms": 8997.27
+    },
+    {
+      "idx": 6,
+      "query": "На Team история файла — 30 дней или 30 версий?",
+      "state": "completed",
+      "error": null,
+      "ttft_ms": 3292.92,
+      "total_ms": 4749.96
+    },
+    {
+      "idx": 7,
+      "query": "Какой официальный десктопный клиент поставить на Linux?",
+      "state": "completed",
+      "error": null,
+      "ttft_ms": 3262.84,
+      "total_ms": 8404.89
+    },
+    {
+      "idx": 8,
+      "query": "Проверь статус моего обращения T100.",
+      "state": "completed",
+      "error": null,
+      "ttft_ms": 5957.55,
+      "total_ms": 10562.73
+    },
+    {
+      "idx": 9,
+      "query": "Назови точную дату появления мобильного клиента NimbusDesk.",
+      "state": "completed",
+      "error": null,
+      "ttft_ms": 2993.36,
+      "total_ms": 4795.64
+    }
+  ]
+}
